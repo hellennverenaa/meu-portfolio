@@ -1,5 +1,31 @@
-# Vue 3 + Vite
+# Hellen Verena — Portfólio Profissional
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Site de apresentação profissional, publicado na Vercel. Reúne projetos de desenvolvimento web, sistemas empresariais, automação e trabalhos acadêmicos, com atenção a problemas reais de operação e produtividade.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Conteúdo
+
+- Projetos autorais e empresariais em diferentes estágios de desenvolvimento.
+- Experiências acadêmicas de desenvolvimento de software e bancos de dados.
+- Soluções comerciais e projetos de empreendedorismo digital.
+
+Informações internas de empresas, credenciais e dados de clientes não devem ser incluídos neste repositório público.
+
+## Tecnologias deste site
+
+Vue 3, JavaScript, Vite, Tailwind CSS e GSAP.
+
+## Desenvolvimento local
+
+Requer Node.js 24.24.0 (definido em `.nvmrc`) e npm.
+
+```bash
+nvm use
+npm ci
+npm run dev
+```
+
+Para gerar a versão de produção:
+
+```bash
+npm run build
+```
